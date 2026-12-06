@@ -1,0 +1,4 @@
+google-genai>=1.0
+lizard>=1.17
+pydantic>=2.0
+pytest>=8.0
